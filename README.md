@@ -1,2 +1,77 @@
-# Senior-frontend-developer-Next.js-interview-skills
- a solid rundown of what a senior Next.js frontend developer should know for interviews
+لیست مهارت‌ها و عناوینی که یک توسعه‌دهنده فرانت‌اند سنیور با Next.js باید برای موفقیت در مصاحبه بداند، همراه با توضیح کوتاه برای هرکدام.
+
+## جاوااسکریپت و تایپ‌اسکریپت پایه
+
+- **Closures و Prototypal Inheritance** — درک عمیق از نحوه‌ی مدیریت حافظه و زنجیره‌ی وراثت در جاوااسکریپت.
+- **Event Loop و Microtasks/Macrotasks** — دانستن ترتیب اجرای کدهای async و تفاوت Promise با setTimeout.
+- **Generics و Utility Types در TypeScript** — توانایی نوشتن تایپ‌های قابل استفاده مجدد و ایمن.
+- **Discriminated Unions و Type Narrowing** — مدیریت حالت‌های مختلف داده با تایپ‌های دقیق.
+- **الگوهای Async** — کار با Promise، async/await، مدیریت race condition و لغو درخواست‌ها با AbortController.
+
+## اصول React
+
+- **Reconciliation و Fiber Architecture** — درک مفهومی از نحوه‌ی به‌روزرسانی DOM توسط ری‌اکت.
+- **Hooks پیشرفته** — زمان‌بندی و cleanup در useEffect، کاربرد درست useMemo/useCallback و موارد استفاده useRef فراتر از DOM.
+- **طراحی Custom Hooks** — استخراج منطق قابل استفاده مجدد در قالب هوک‌های سفارشی.
+- **Context API در برابر مدیریت state خارجی** — شناخت مزایا و معایب هر رویکرد.
+- **کامپوننت‌های Controlled و Uncontrolled** — تفاوت در مدیریت فرم‌ها و ورودی‌ها.
+- **Error Boundaries و Suspense** — مدیریت خطا و بارگذاری غیرهمزمان در ری‌اکت.
+- **React Server Components در برابر Client Components** — مدل ذهنی درست، نه فقط نحو کد.
+
+## تخصصی Next.js
+
+- **App Router در برابر Pages Router** — تفاوت‌ها و ملاحظات مهاجرت بین این دو.
+- **استراتژی‌های رندر** — SSR، SSG، ISR و CSR و زمان استفاده از هرکدام.
+- **الگوهای واکشی داده** — Server Actions، Route Handlers و رفتار کش fetch (نکته‌ای که بعد از Next 13 خیلی‌ها را گیج می‌کند).
+- **Middleware و Edge Runtime در برابر Node Runtime** — تفاوت محیط اجرا و کاربردهای هرکدام.
+- **مسیرهای پویا، Parallel Routes و Intercepting Routes** — تکنیک‌های پیشرفته مسیریابی.
+- **بهینه‌سازی تصویر و فونت** — عملکرد داخلی next/image و next/font.
+- **Streaming و Suspense Boundaries** — استفاده از loading.tsx برای بارگذاری تدریجی.
+- **Metadata API** — پیاده‌سازی سئو در سطح صفحه و لایه‌های تودرتو.
+
+## مدیریت State
+
+- **انتخاب بین Redux، Zustand، Jotai و state داخلی React** — تشخیص نیاز واقعی پروژه.
+- **تفاوت Server State و Client State** — جایگاه ابزارهایی مثل TanStack Query.
+- **به‌روزرسانی خوش‌بینانه (Optimistic Updates) و استراتژی‌های Cache Invalidation** — مدیریت هماهنگی داده بین کلاینت و سرور.
+
+## کارایی (Performance)
+
+- **تحلیل باندل و Code Splitting** — کاهش حجم بارگذاری اولیه با import پویا.
+- **Core Web Vitals** — LCP، INP و CLS و روش‌های بهبود هرکدام.
+- **دام‌های Memoization** — memo کردن بیش از حد و مشکلات برابری ارجاعی (referential equality).
+- **عدم تطابق Hydration** — علت‌ها و روش‌های دیباگ این مشکل رایج.
+- **Virtualization برای لیست‌های بلند** — رندر بهینه‌ی لیست‌های بزرگ.
+
+## معماری استایل‌دهی
+
+- **CSS-in-JS، Tailwind و CSS Modules** — مقایسه و تداخل‌های CSS-in-JS با Server Components.
+- **تفکر سیستم طراحی (Design System)** — ساخت کتابخانه کامپوننت قابل نگهداری.
+
+## تست
+
+- **تست واحد** — استفاده از Jest یا Vitest.
+- **تست کامپوننت** — فلسفه React Testing Library: تست رفتار، نه پیاده‌سازی.
+- **تست End-to-End** — ابزارهایی مثل Playwright یا Cypress.
+- **استراتژی‌های Mock کردن API** — شبیه‌سازی درخواست‌های شبکه در تست‌ها.
+
+## معماری و طراحی سیستم (نقطه تمایز سطح سنیور)
+
+- **ساختار پوشه‌ها در پروژه‌های بزرگ** — سازمان‌دهی بر اساس فیچر در برابر نوع فایل.
+- **ابزارهای Monorepo** — آشنایی با Turborepo یا Nx در صورت نیاز نقش شغلی.
+- **طراحی لایه API** — جداسازی فرانت‌اند از قرارداد بک‌اند.
+- **میکروفرانت‌اند** — مزایا، معایب و زمان توجیه‌پذیر بودن آن.
+- **الگوهای احراز هویت** — JWT در برابر session، فرآیند refresh token و محافظت از مسیر با middleware.
+
+## امنیت
+
+- **XSS و CSRF** — مفاهیم پایه و نحوه‌ی مقابله ری‌اکت و Next.js با آن‌ها (و جاهایی که کافی نیست).
+- **Content Security Policy** — تنظیمات پایه برای افزایش امنیت.
+- **مدیریت صحیح متغیرهای محیطی و اطلاعات محرمانه** — تفاوت دسترسی در سمت سرور و کلاینت.
+
+## نشانه‌های رهبری و مهارت‌های نرم (برای مصاحبه‌های سطح سنیور به بالا)
+
+- **فلسفه Code Review** — رویکرد شما در بازبینی کد تیم.
+- **راهنمایی و آموزش اعضای جونیور تیم** — تجربه منتورینگ.
+- **تأثیرگذاری در تصمیمات فنی** — مثلاً هدایت مهاجرت از Pages Router به App Router.
+- **توانایی بیان تریدآف‌ها (Trade-offs)** — مصاحبه‌کننده‌ها می‌خواهند دلیل انتخاب را بشنوند، نه فقط خود انتخاب را.
